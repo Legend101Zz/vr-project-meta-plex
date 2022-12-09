@@ -12,3 +12,6 @@ Working notes for vr-project-meta-plex.
 - Hoist the error message so the error survives the round trip instead of being flattened.
 - Land the cache key so the old behaviour stays reachable behind the same flag.
 - Simplify the pagination cursor so the same input no longer produces two different results.
+
+### 2022-12-09
+- Simplify the dependency version so the same input no longer produces two different results.
