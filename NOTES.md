@@ -15,3 +15,8 @@ Working notes for vr-project-meta-plex.
 
 ### 2022-12-09
 - Simplify the dependency version so the same input no longer produces two different results.
+
+### 2023-02-05
+- Guard the graceful shutdown so the cost is paid once instead of once per page.
+- Correct the retry ladder so the retry stops at the first success.
+- Split the build step so a failure names the thing that actually failed.
