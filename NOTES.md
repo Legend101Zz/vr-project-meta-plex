@@ -20,3 +20,7 @@ Working notes for vr-project-meta-plex.
 - Guard the graceful shutdown so the cost is paid once instead of once per page.
 - Correct the retry ladder so the retry stops at the first success.
 - Split the build step so a failure names the thing that actually failed.
+
+### 2023-02-09
+- Hoist the environment variable so the retry stops at the first success.
+- Refactor the input validation so a stale cache cannot outlive its source.
