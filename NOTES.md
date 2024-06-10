@@ -24,3 +24,6 @@ Working notes for vr-project-meta-plex.
 ### 2023-02-09
 - Hoist the environment variable so the retry stops at the first success.
 - Refactor the input validation so a stale cache cannot outlive its source.
+
+### 2024-06-10
+- Tighten the dependency version so the message is written once and read by everyone.
