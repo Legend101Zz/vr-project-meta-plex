@@ -27,3 +27,6 @@ Working notes for vr-project-meta-plex.
 
 ### 2024-06-10
 - Tighten the dependency version so the message is written once and read by everyone.
+
+### 2024-06-12
+- Harden the write path so a stale cache cannot outlive its source.
