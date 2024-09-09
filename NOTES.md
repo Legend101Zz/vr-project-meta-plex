@@ -30,3 +30,6 @@ Working notes for vr-project-meta-plex.
 
 ### 2024-06-12
 - Harden the write path so a stale cache cannot outlive its source.
+
+### 2024-09-09
+- Split the error message so the cost is paid once instead of once per page.
