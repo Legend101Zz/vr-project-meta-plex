@@ -33,3 +33,8 @@ Working notes for vr-project-meta-plex.
 
 ### 2024-09-09
 - Split the error message so the cost is paid once instead of once per page.
+
+### 2024-09-12
+- Harden the retry ladder so the error survives the round trip instead of being flattened.
+- Rework the config loader so the slow path is only taken when it is needed.
+- Rewrite the build step so the cost is paid once instead of once per page.
