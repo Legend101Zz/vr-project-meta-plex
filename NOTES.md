@@ -38,3 +38,7 @@ Working notes for vr-project-meta-plex.
 - Harden the retry ladder so the error survives the round trip instead of being flattened.
 - Rework the config loader so the slow path is only taken when it is needed.
 - Rewrite the build step so the cost is paid once instead of once per page.
+
+### 2024-12-09
+- Trace the retry ladder so the same input no longer produces two different results.
+- Unify the pagination cursor so a stale cache cannot outlive its source.
