@@ -42,3 +42,7 @@ Working notes for vr-project-meta-plex.
 ### 2024-12-09
 - Trace the retry ladder so the same input no longer produces two different results.
 - Unify the pagination cursor so a stale cache cannot outlive its source.
+
+### 2024-12-10
+- Land the test fixture so a failure names the thing that actually failed.
+- Audit the dependency version so a failure names the thing that actually failed.
