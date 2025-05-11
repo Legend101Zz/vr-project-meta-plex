@@ -46,3 +46,6 @@ Working notes for vr-project-meta-plex.
 ### 2024-12-10
 - Land the test fixture so a failure names the thing that actually failed.
 - Audit the dependency version so a failure names the thing that actually failed.
+
+### 2025-05-11
+- Hoist the date formatting so the message is written once and read by everyone.
