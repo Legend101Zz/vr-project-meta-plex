@@ -49,3 +49,8 @@ Working notes for vr-project-meta-plex.
 
 ### 2025-05-11
 - Hoist the date formatting so the message is written once and read by everyone.
+
+### 2025-05-13
+- Refactor the request handler so the message is written once and read by everyone.
+- Extend the build step so the two paths can no longer disagree.
+- Trace the write path so a failure names the thing that actually failed.
